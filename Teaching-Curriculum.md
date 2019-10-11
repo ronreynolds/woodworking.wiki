@@ -110,6 +110,8 @@
 
 # References
 * https://drive.google.com/open?id=1kpFq1QMPqfOq8GlzMwW8YEp-XW8gueH2 - excellent read that explains all 7 principles well
+* https://www.norcalwoodturners.org/resources/Documents/Youth%20Training%20Files/Documents/teachingguide.pdf - AAW teaching guide
+* https://www.facebook.com/notes/ron-reynolds/wood-turning-videos-info/10159370371526959/ - my FB Note on woodturning
 * https://vimeo.com/woodturning - Stuart Batty's main Vimeo page
 * https://vimeo.com/137484615 - 7 Fundamentals
 * 
