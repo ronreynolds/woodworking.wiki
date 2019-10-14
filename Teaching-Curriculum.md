@@ -43,7 +43,7 @@
     * negative-rake scraper
   * skew
   * parting tool
-  * parts
+  * sections
     * bevel
     * heel
     * wing
