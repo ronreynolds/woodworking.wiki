@@ -1,6 +1,7 @@
 the purpose of this wiki is to collect links to the "4 Ways" turnings.
 
-| Piece                | Rich | Tomislav | Sam | Mike |
+| Piece                | Rich     | Tomislav | Sam      | Mike     |
+|----------------------|----------|----------|----------|----------|
 | Cross-grain box      | https://www.youtube.com/watch?v=4xZaoSiLrDo | | | |
 | Wide-rimmed bowl     | https://www.youtube.com/watch?v=CvKNy3gpqlo | | | |
 | Vase                 | https://www.youtube.com/watch?v=Ixa-o9yitNM | | | |
