@@ -3,9 +3,9 @@ the purpose of this wiki is to collect links to the "4 Ways" turnings.
 | ----- | ---- | -------- | --- | ---- |
 | Cross-grain box      | [Rich](https://www.youtube.com/watch?v=4xZaoSiLrDo) | [Tomislav](https://www.youtube.com/watch?v=1oYtmYTfrr8) | [Sam](https://www.youtube.com/watch?v=dqYd0CS-KHg) | [Mike](https://www.youtube.com/watch?v=NeBf-MkK9do) |
 | Wide-rimmed bowl     | [Rich](https://www.youtube.com/watch?v=CvKNy3gpqlo) | [Tomislav](https://www.youtube.com/watch?v=fYLJS3NNygI) | [Sam](https://www.youtube.com/watch?v=luT8-o2e98E) | [Mike](https://www.youtube.com/watch?v=dFLEEc7BJ7A) |
-| Vase                 | [Rich](https://www.youtube.com/watch?v=Ixa-o9yitNM) | [Tomislav]() | [Sam]() | [Mike]() |
-| Stool                | [Rich](https://www.youtube.com/watch?v=SGozOdWDWeo) | [Tomislav]() | [Sam]() | [Mike]() |
-| Embellished Bowl     | [Rich](https://www.youtube.com/watch?v=biBY2eQTJ94) | [Tomislav]() | [Sam]() | [Mike]() |
+| Vase                 | [Rich](https://www.youtube.com/watch?v=Ixa-o9yitNM) | [Tomislav](https://www.youtube.com/watch?v=Gy11f6A3WCs) | [Sam](https://www.youtube.com/watch?v=IrULvnpp3EA) | [Mike](https://www.youtube.com/watch?v=-Mk-BfIc7Xg) |
+| Stool                | [Rich](https://www.youtube.com/watch?v=SGozOdWDWeo) | [Tomislav](https://www.youtube.com/watch?v=O31xSZAlHEY) | [Sam](https://www.youtube.com/watch?v=4bfY-ZD5p3Y) | [Mike](https://www.youtube.com/watch?v=Fr0_BNynZBU) |
+| Embellished Bowl     | [Rich](https://www.youtube.com/watch?v=biBY2eQTJ94) | [Tomislav](https://www.youtube.com/watch?v=4gSd6IV0UVs) | [Sam](https://www.youtube.com/watch?v=BUseKY2S0zo) | [Mike](https://www.youtube.com/watch?v=qDQwDg-RAHs) |
 | Ebonised hollow-form | [Rich](https://www.youtube.com/watch?v=NQ-5n0dsSLw) | [Tomislav]() | [Sam]() | [Mike]() |
 | Bark-rimmed bowl     | [Rich](https://www.youtube.com/watch?v=X2WFde9uTbM) | [Tomislav]() | [Sam]() | [Mike]() |
 | Suction-fit box      | [Rich](https://www.youtube.com/watch?v=srAQu44VqOo) | [Tomislav]() | [Sam]() | [Mike]() |
@@ -34,4 +34,4 @@ the purpose of this wiki is to collect links to the "4 Ways" turnings.
 | Osage Orange?        | [Rich](https://www.youtube.com/watch?v=uvpMRB2sdiM) | [Tomislav]() | [Sam]() | [Mike]() |
 | Picture Frame        | [Rich](https://www.youtube.com/watch?v=Z8Ksq9R1XmY) | [Tomislav]() | [Sam]() | [Mike]() |
 | Mallets              | [Rich](https://www.youtube.com/watch?v=QUUta1bSWUU) | [Tomislav]() | [Sam]() | [Mike]() |
-| Mortice/Pestle       | [Rich](https://www.youtube.com/watch?v=1nyOVO7QJV8) | [Tomislav](https://www.youtube.com/watch?v=bvfNvwekXLg) | [Sam](https://www.youtube.com/watch?v=uquzPFGjx5M) | [Mike](https://www.youtube.com/watch?v=yMJQozQ93tE) |
+| Mortar/Pestle        | [Rich](https://www.youtube.com/watch?v=1nyOVO7QJV8) | [Tomislav](https://www.youtube.com/watch?v=bvfNvwekXLg) | [Sam](https://www.youtube.com/watch?v=uquzPFGjx5M) | [Mike](https://www.youtube.com/watch?v=yMJQozQ93tE) |
