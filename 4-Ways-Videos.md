@@ -1,9 +1,7 @@
 the purpose of this wiki is to collect links to the "4 Ways" turnings.
 
-| Piece                | Rich     | Tomislav | Sam      | Mike     |
-|----------------------|----------|----------|----------|----------|
 | Cross-grain box      | [Rich](https://www.youtube.com/watch?v=4xZaoSiLrDo) | [Tomislav](https://www.youtube.com/watch?v=1oYtmYTfrr8) | [Sam](https://www.youtube.com/watch?v=dqYd0CS-KHg) | [Mike](https://www.youtube.com/watch?v=NeBf-MkK9do) |
-| Wide-rimmed bowl     | https://www.youtube.com/watch?v=CvKNy3gpqlo | https://www.youtube.com/watch?v=fYLJS3NNygI | https://www.youtube.com/watch?v=luT8-o2e98E | https://www.youtube.com/watch?v=dFLEEc7BJ7A |
+| Wide-rimmed bowl     | [Rich](https://www.youtube.com/watch?v=CvKNy3gpqlo) | [Tomislav](https://www.youtube.com/watch?v=fYLJS3NNygI) | [Sam](https://www.youtube.com/watch?v=luT8-o2e98E) | [Mike](https://www.youtube.com/watch?v=dFLEEc7BJ7A) |
 | Vase                 | https://www.youtube.com/watch?v=Ixa-o9yitNM | | | |
 | Stool                | https://www.youtube.com/watch?v=SGozOdWDWeo | | | |
 | Embellished Bowl     | https://www.youtube.com/watch?v=biBY2eQTJ94 | | | |
