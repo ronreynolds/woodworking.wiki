@@ -2,9 +2,11 @@ Root wood-turning wiki to make finding all other wikis that much easier (hopeful
 
 * Vocabulary
 * Teaching
-  * Curriculum (WIP) - https://github.com/ronreynolds/woodturning/wiki/Teaching-Curriculum
+  * [Curriculum (WIP)](Teaching-Curriculum)
   * Videos
     * [4-Ways Videos](4-ways)
 * Wood
+* Sharpening
+  * [Tool Angles](tool-angles)
 * Finishing
   * Shine Juice - https://github.com/ronreynolds/woodturning/wiki/Shine-Juice
